@@ -5,7 +5,7 @@
 - Clone the forked repository.
 - In a text editor, find and replace all occurrences of `plandocument-starter`
   with the project slug (last part of the URL) of your forked repository.
-- Find and replace all occurrences of 'Plan Document Starter' with the
+- Find and replace all occurrences of `Plan Document Starter` with the
   human-readable name of your plan.
 - Customize the directory names and text of the pages in the `content`
   directory.
