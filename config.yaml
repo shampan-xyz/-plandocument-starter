@@ -3,6 +3,8 @@ languageCode: en-us
 title: Plan Document Starter
 theme: plandocument
 params:
+  analytics:
+    measurementId: "G-G42XR2FZBG"
   agency:
     name: Champaign Urbana Urbanized Area Transportation Study
     logo: img/cuuats-logo.svg
@@ -12,3 +14,7 @@ params:
     facebook: https://www.facebook.com/CUUATS/
     twitter: https://twitter.com/cuuats
     youtube: https://www.youtube.com/channel/UCUuJgNI211l8bczez5T5BkQ
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
