@@ -3,6 +3,7 @@ languageCode: en-us
 title: Safe Streets for All
 theme: ss4a-website-theme-rural-plan
 params:
+  primary_color: "#667399"
   analytics:
     measurementId: "G-G42XR2FZBG"
   agency:
