@@ -1,7 +1,7 @@
 baseURL: https://ccrpc.gitlab.io/ss4a-rural
 languageCode: en-us
 title: Safe Streets for All
-theme: ss4a-website-theme-rural-plan
+theme: hugo-arcana
 params:
   primary_color: "#667399"
   analytics:

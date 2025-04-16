@@ -1,9 +1,5 @@
 ---
 title: Home
 draft: false
+image: Rural.jpg
 ---
-
-# Safe Streets for All
-<p float="left">
-  <img src="Rural.png" width="100%" />
-</p>
