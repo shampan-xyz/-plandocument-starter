@@ -4,8 +4,8 @@ pages:
   script:
     - mkdir -p themes
     - cd themes
-    - git clone https://gitlab.com/ccrpc/ss4a-website-theme-rural-plan
-    - cd ss4a-website-theme-rural-plan
+    - git clone https://github.com/half-duplex/hugo-arcana.git
+    - cd hugo-arcana
     - cd ../..
     - hugo
   artifacts:
