@@ -1,3 +1,5 @@
+# THIS IS JUST A GITHUB MIRROR. AUTHORITATIVE VERSION IS ON GITLAB: https://gitlab.com/ccrpc/plandocument-starter
+
 # Plan Document Starter
 
 ## Repository Setup
